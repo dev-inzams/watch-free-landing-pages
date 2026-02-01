@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChronoLux - Premium Timepieces</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-clock"></i>
+                <span>ChronoLux</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#order" class="nav-cta">Order Now</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section 1: Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Timeless Elegance<br><span class="highlight">On Your Wrist</span></h1>
+                <p class="hero-subtitle">Discover our exclusive collection of premium timepieces crafted with precision and designed for those who appreciate the finer things in life.</p>
+                <div class="hero-buttons">
+                    <a href="#collection" class="btn btn-primary">Explore Collection</a>
+                    <a href="#order" class="btn btn-secondary">Shop Now</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Authentic</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-images">
+                <div class="hero-image main">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Luxury Watch">
+                </div>
+                <div class="hero-image floating float-1">
+                    <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=300" alt="Watch Detail">
+                </div>
+                <div class="hero-image floating float-2">
+                    <img src="https://images.unsplash.com/photo-1619134778706-7015533a6150?w=300" alt="Watch Close-up">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator" onclick="scrollToFeatures()">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Section 2: Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why Choose Us</span>
+                <h2 class="section-title">Crafted with Excellence</h2>
+                <p class="section-subtitle">Every timepiece in our collection represents the pinnacle of watchmaking craftsmanship</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Premium Materials</h3>
+                    <p>Crafted from the finest stainless steel, sapphire crystal, and genuine leather straps for lasting durability.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Swiss Movement</h3>
+                    <p>Powered by precision Swiss quartz and automatic movements for accurate timekeeping.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3>Water Resistant</h3>
+                    <p>Built to withstand water pressure up to 100 meters, perfect for everyday wear.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>5-Year Warranty</h3>
+                    <p>Complete peace of mind with our comprehensive 5-year international warranty.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Free Shipping</h3>
+                    <p>Complimentary worldwide shipping with insurance and tracking on all orders.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-undo"></i>
+                    </div>
+                    <h3>30-Day Returns</h3>
+                    <p>Not satisfied? Return within 30 days for a full refund, no questions asked.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Product Collection -->
+    <section id="collection" class="collection">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Collection</span>
+                <h2 class="section-title">Featured Timepieces</h2>
+                <p class="section-subtitle">Explore our handpicked selection of exquisite watches</p>
+            </div>
+            <div class="collection-grid">
+                <div class="watch-card">
+                    <div class="watch-image">
+                        <img src="https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?w=400" alt="Classic Elegance">
+                        <div class="watch-overlay">
+                            <button class="quick-view" onclick="openModal('classic')">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="watch-info">
+                        <h3>Classic Elegance</h3>
+                        <p class="watch-description">Timeless design meets modern sophistication</p>
+                        <div class="watch-price">
+                            <span class="current-price">$299</span>
+                            <span class="original-price">$399</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart('Classic Elegance', 299)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-image">
+                        <img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=400" alt="Royal Heritage">
+                        <div class="watch-overlay">
+                            <button class="quick-view" onclick="openModal('royal')">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="watch-info">
+                        <h3>Royal Heritage</h3>
+                        <p class="watch-description">A tribute to traditional watchmaking excellence</p>
+                        <div class="watch-price">
+                            <span class="current-price">$449</span>
+                            <span class="original-price">$599</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart('Royal Heritage', 449)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-image">
+                        <img src="https://images.unsplash.com/photo-1539874754764-5a96559165b0?w=400" alt="Sport Pro">
+                        <div class="watch-overlay">
+                            <button class="quick-view" onclick="openModal('sport')">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="watch-info">
+                        <h3>Sport Pro</h3>
+                        <p class="watch-description">Built for adventure and active lifestyles</p>
+                        <div class="watch-price">
+                            <span class="current-price">$349</span>
+                            <span class="original-price">$449</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart('Sport Pro', 349)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-image">
+                        <img src="https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?w=400" alt="Midnight Black">
+                        <div class="watch-overlay">
+                            <button class="quick-view" onclick="openModal('midnight')">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="watch-info">
+                        <h3>Midnight Black</h3>
+                        <p class="watch-description">Bold, mysterious, and undeniably stylish</p>
+                        <div class="watch-price">
+                            <span class="current-price">$379</span>
+                            <span class="original-price">$499</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart('Midnight Black', 379)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-subtitle">Real reviews from watch enthusiasts around the world</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Absolutely stunning timepiece! The craftsmanship is exceptional and it looks even better in person. I've received countless compliments."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100" alt="James Wilson">
+                        <div class="author-info">
+                            <h4>James Wilson</h4>
+                            <span>Business Executive</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Best investment I've made. The watch keeps perfect time and the leather strap is incredibly comfortable. Customer service was outstanding too!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100" alt="Sarah Chen">
+                        <div class="author-info">
+                            <h4>Sarah Chen</h4>
+                            <span>Marketing Director</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"I've been collecting watches for 20 years, and this brand stands out for quality and value. The attention to detail is remarkable."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100" alt="Michael Roberts">
+                        <div class="author-info">
+                            <h4>Michael Roberts</h4>
+                            <span>Watch Collector</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-dots">
+                <span class="dot active" onclick="showTestimonial(0)"></span>
+                <span class="dot" onclick="showTestimonial(1)"></span>
+                <span class="dot" onclick="showTestimonial(2)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Pricing/Packages -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Pricing</span>
+                <h2 class="section-title">Choose Your Style</h2>
+                <p class="section-subtitle">Select the perfect package that suits your needs</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">199</span>
+                        </div>
+                        <p class="pricing-period">One-time purchase</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Classic Collection Watch</li>
+                        <li><i class="fas fa-check"></i> Genuine Leather Strap</li>
+                        <li><i class="fas fa-check"></i> 2-Year Warranty</li>
+                        <li><i class="fas fa-check"></i> Free Shipping</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Premium Gift Box</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Extra Strap</li>
+                    </ul>
+                    <button class="pricing-btn" onclick="selectPackage('Starter', 199)">Select Package</button>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Premium</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">349</span>
+                        </div>
+                        <p class="pricing-period">One-time purchase</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Premium Collection Watch</li>
+                        <li><i class="fas fa-check"></i> Choice of Strap Material</li>
+                        <li><i class="fas fa-check"></i> 5-Year Warranty</li>
+                        <li><i class="fas fa-check"></i> Express Shipping</li>
+                        <li><i class="fas fa-check"></i> Premium Gift Box</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Extra Strap</li>
+                    </ul>
+                    <button class="pricing-btn" onclick="selectPackage('Premium', 349)">Select Package</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Luxury</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">599</span>
+                        </div>
+                        <p class="pricing-period">One-time purchase</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Luxury Collection Watch</li>
+                        <li><i class="fas fa-check"></i> Premium Materials</li>
+                        <li><i class="fas fa-check"></i> Lifetime Warranty</li>
+                        <li><i class="fas fa-check"></i> Priority Express Shipping</li>
+                        <li><i class="fas fa-check"></i> Luxury Gift Box</li>
+                        <li><i class="fas fa-check"></i> 2 Extra Straps</li>
+                    </ul>
+                    <button class="pricing-btn" onclick="selectPackage('Luxury', 599)">Select Package</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Order Form -->
+    <section id="order" class="order">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Order Now</span>
+                <h2 class="section-title">Complete Your Purchase</h2>
+                <p class="section-subtitle">Fill in your details and we'll deliver your timepiece to your doorstep</p>
+            </div>
+            <div class="order-container">
+                <div class="order-summary">
+                    <h3>Order Summary</h3>
+                    <div class="cart-items" id="cartItems">
+                        <div class="empty-cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            <p>Your cart is empty</p>
+                            <span>Select a watch from our collection above</span>
+                        </div>
+                    </div>
+                    <div class="cart-total">
+                        <div class="subtotal">
+                            <span>Subtotal:</span>
+                            <span id="subtotal">$0</span>
+                        </div>
+                        <div class="shipping">
+                            <span>Shipping:</span>
+                            <span id="shipping">Free</span>
+                        </div>
+                        <div class="total">
+                            <span>Total:</span>
+                            <span id="total">$0</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-form">
+                    <form id="orderForm" onsubmit="handleOrder(event)">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="your@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="mobile">Mobile Number *</label>
+                                <input type="tel" id="mobile" name="mobile" required placeholder="+1 234 567 8900">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Delivery Address *</label>
+                            <textarea id="address" name="address" rows="3" required placeholder="Enter your complete delivery address"></textarea>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City *</label>
+                                <input type="text" id="city" name="city" required placeholder="Your city">
+                            </div>
+                            <div class="form-group">
+                                <label for="postalCode">Postal Code *</label>
+                                <input type="text" id="postalCode" name="postalCode" required placeholder="Postal code">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="country">Country *</label>
+                            <select id="country" name="country" required>
+                                <option value="">Select your country</option>
+                                <option value="US">United States</option>
+                                <option value="UK">United Kingdom</option>
+                                <option value="CA">Canada</option>
+                                <option value="AU">Australia</option>
+                                <option value="DE">Germany</option>
+                                <option value="FR">France</option>
+                                <option value="IT">Italy</option>
+                                <option value="ES">Spain</option>
+                                <option value="JP">Japan</option>
+                                <option value="SG">Singapore</option>
+                                <option value="OTHER">Other</option>
+                            </select>
+                        </div>
+                        <div class="payment-section">
+                            <h4>Payment Method</h4>
+                            <div class="payment-methods">
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="card" checked>
+                                    <span class="payment-label">
+                                        <i class="fas fa-credit-card"></i>
+                                        Credit/Debit Card
+                                    </span>
+                                </label>
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="paypal">
+                                    <span class="payment-label">
+                                        <i class="fab fa-paypal"></i>
+                                        PayPal
+                                    </span>
+                                </label>
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="cod">
+                                    <span class="payment-label">
+                                        <i class="fas fa-money-bill-wave"></i>
+                                        Cash on Delivery
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+                        <button type="submit" class="payment-btn" id="paymentBtn" disabled>
+                            <i class="fas fa-lock"></i>
+                            Complete Payment - <span id="btnTotal">$0</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-clock"></i>
+                        <span>ChronoLux</span>
+                    </div>
+                    <p>Crafting timeless elegance since 2009. We believe a watch is more than a timepiece—it's a statement of who you are.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#collection">Collection</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#order">Order Now</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Return & Refund Policy</a></li>
+                        <li><a href="#">Warranty Information</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for exclusive offers and new arrivals</p>
+                    <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ChronoLux. All rights reserved.</p>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick View Modal -->
+    <div id="quickViewModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImg" src="" alt="Watch">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle">Watch Name</h2>
+                    <p id="modalDesc">Description</p>
+                    <div class="modal-features">
+                        <h4>Features:</h4>
+                        <ul id="modalFeatures">
+                            <li>Swiss Movement</li>
+                            <li>Sapphire Crystal</li>
+                            <li>Water Resistant 100m</li>
+                            <li>5-Year Warranty</li>
+                        </ul>
+                    </div>
+                    <div class="modal-price" id="modalPrice">$299</div>
+                    <button class="btn btn-primary" onclick="addFromModal()">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal success-modal">
+        <div class="modal-content">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Order Placed Successfully!</h2>
+            <p>Thank you for your purchase. You will receive a confirmation email shortly.</p>
+            <button class="btn btn-primary" onclick="closeSuccessModal()">Continue Shopping</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
